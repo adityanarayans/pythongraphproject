@@ -1,0 +1,25 @@
+customer_id,name,email,region,signup_date
+1, John Smith ,JOHN@MAIL.COM,North,2023-01-10
+2,Alice Brown,alice@mail.com,West,12/02/2023
+3,Bob Lee,,East,03-15-2023
+1,John Smith Duplicate,john@mail.com,North,2023-02-10
+1,John Smith,john@mail.com,North,2023-01-10
+2,Alice Brown,alice@mail.com,West,2023-02-12
+3,Bob Lee,bob@mail.com,East,2023-03-15
+4,Emma White,emma@mail.com,South,2023-04-01
+5,Liam Green,liam@mail.com,North,2023-05-20
+6,Noah Black,noah@mail.com,West,2023-06-18
+7,Olivia King,olivia@mail.com,East,2023-07-11
+8,William Hall,william@mail.com,South,2023-08-22
+9,Sophia Young,sophia@mail.com,North,2023-09-10
+10,James Scott,james@mail.com,West,2023-10-05
+11,Henry Adams,henry@mail.com,East,2023-11-03
+12,Grace Hill,grace@mail.com,South,2023-12-01
+13,Lucas Ward,lucas@mail.com,North,2024-01-14
+14,Chloe Reed,chloe@mail.com,West,2024-02-10
+15,Daniel Cook,daniel@mail.com,East,2024-03-02
+16,Mia Bell,mia@mail.com,South,2024-03-25
+17,Ethan Cox,ethan@mail.com,North,2024-04-11
+18,Ava Murphy,ava@mail.com,West,2024-04-29
+19,Jack Price,jack@mail.com,East,2024-05-15
+20,Lily Morris,lily@mail.com,South,2024-06-01

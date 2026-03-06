@@ -1,0 +1,4 @@
+customer_id,name,email,region,signup_date,is_valid_email
+1,John Smith Duplicate,john@mail.com,North,2023-02-10,True
+2,Alice Brown,alice@mail.com,West,2023-02-12,True
+3,Bob Lee,,East,2023-03-15,False

@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_price
+1,Phone,Electronics,500
+2,Laptop,Electronics,1000
+3,Tablet,Electronics,300
+4,Headphones,Electronics,120
+5,Sofa,Furniture,800
+6,Chair,Furniture,150
+7,Table,Furniture,400
+8,Shirt,Clothing,50
+9,Jeans,Clothing,80
+10,Jacket,Clothing,120
+11,Watch,Accessories,200
+12,Bag,Accessories,90
